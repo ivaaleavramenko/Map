@@ -2,6 +2,9 @@
 #include "Map.hpp"
 #include <string>
 
+
+// Тесты
+
 TEST(MapTest, DefaultConstructor) {
     Map<int, std::string> m;
     EXPECT_TRUE(m.empty());
